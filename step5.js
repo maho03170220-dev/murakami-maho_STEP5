@@ -1,6 +1,5 @@
 //設問１
 const inputfield = document.getElementById('input');
-
 const result = document.getElementById('result');
 
 const button = document.getElementById("button");
@@ -13,7 +12,6 @@ button.addEventListener("click", function () {
 
 //設問２
 const background = document.getElementById("backgroundcolor");
-
 background.addEventListener("click", changecolor);
 
 const colors = ["lightblue", "lightgreen", "lightcoral"];
@@ -91,6 +89,7 @@ function tables() {
   inputfield.value = "";
 
 }
+
 
 //設問７
 
