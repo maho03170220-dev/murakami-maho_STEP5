@@ -59,7 +59,7 @@ function tables() {
     count.textContent = tablebody.children.length;
 
     if (tablebody.children.length < 3) {
-      togglebutton.style.display = "inline-block";
+      button.style.display = "inline-block";
     }
   });
 
@@ -73,7 +73,7 @@ function tables() {
 
 
   if (tablebody.children.length >= 3) {
-    togglebutton.style.display = "none";
+    button.style.display = "none";
   }
 
   if (tablebody.children.length > 3) {
