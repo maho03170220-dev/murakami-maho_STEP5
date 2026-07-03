@@ -1,13 +1,15 @@
-//設問１
+//設問１.3
 const inputfield = document.getElementById('input');
 const result = document.getElementById('result');
 
 const button = document.getElementById("button");
 button.addEventListener("click", function () {
-  result.textContent = inputfield.value;
   if (inputfield.value === "") {
-    result.textContent = "入力が空です";
+    alert("入力値が空です。");
+    return;
   }
+  result.textContent = inputfield.value;
+  result.classList.toggle("highlight");
 });
 
 //設問２
@@ -18,10 +20,10 @@ const colors = ["lightblue", "lightgreen", "lightcoral"];
 
 let i = 0;
 
-const text = document.getElementById('result');
+const body = document.body;
 
 function changecolor() {
-  text.style.backgroundColor = colors[i];
+  body.style.backgroundColor = colors[i];
   i++;
 
   if (i >= colors.length) {
@@ -29,12 +31,6 @@ function changecolor() {
   }
 }
 
-//設問３
-const togglebutton = document.getElementById('button');
-togglebutton.addEventListener("click", highlight);
-function highlight() {
-  text.classList.toggle("highlight");
-}
 
 //設問４,5,6
 const count = document.getElementById("count");
